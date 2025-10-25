@@ -1,0 +1,22 @@
+ 
+<div class="py-8 row">
+	<div class="col-sm-1">
+	  <img alt="{{ doc.name }}" src="{{ doc.image }}"/>
+	</div>
+	<div class="col">
+	  <a class="font-size-lg" href="{{ doc.route }}">{{ doc.name }}</a>
+	  <p class="text-muted">By {{ doc.author }}</p>
+	</div>
+</div> 
+  
+  <!-- {% extends "templates/web.html" %}
+
+  {% block page_content %}
+  <h1>Articles</h1>
+  
+  {% for doc in frappe.get_all("Article", fields=["name", "author", "image", "route"]) %}
+	  {% include "your_app/templates/includes/article_row.html" %}
+  {% endfor %}
+  
+  {% endblock %}
+   -->
